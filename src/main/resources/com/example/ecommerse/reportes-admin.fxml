@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="panePequeno" stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.ReportesAdminController">
+   <children>
+      <Button layoutX="113.0" layoutY="104.0" mnemonicParsing="false" onAction="#onClicVentas" styleClass="boton-carrito" text="Reporte de ventas por periodo y productos más vendidos " />
+      <Button layoutX="162.0" layoutY="51.0" mnemonicParsing="false" onAction="#onClicInventario" styleClass="boton-carrito" text="Reporte de estado y rotación de inventario." />
+      <Button layoutX="98.0" mnemonicParsing="false" onAction="#onClicRecomendaciones" styleClass="boton-carrito" text="Reporte de sugerencias de abasto pendientes vs. atendidas." />
+      <AnchorPane fx:id="paneFechas" layoutX="70.0" layoutY="151.0" prefHeight="123.0" prefWidth="497.0" visible="false">
+         <children>
+            <DatePicker fx:id="fechaInicio" layoutX="15.0" layoutY="51.0" />
+            <DatePicker fx:id="fechaFin" layoutX="258.0" layoutY="51.0" />
+            <Label layoutX="198.0" layoutY="6.0" text="Introduce el periodo" />
+            <Label layoutX="93.0" layoutY="31.0" text="Fecha inicio:" />
+            <Label layoutX="336.0" layoutY="31.0" text="Fecha fin:" />
+            <Button layoutX="173.0" layoutY="102.0" mnemonicParsing="false" onAction="#onClicGenerar" styleClass="botonVolver" text="Generar reporte" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

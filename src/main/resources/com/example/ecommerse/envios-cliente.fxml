@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.EnviosClienteController">
+   <children>
+      <Label layoutX="201.0" layoutY="33.0" styleClass="label-titulo" text="Mis envios" />
+      <TableView fx:id="tablaEnvios" layoutY="100.0" prefHeight="200.0" prefWidth="491.0" styleClass="table-view-productos" />
+   </children>
+</AnchorPane>

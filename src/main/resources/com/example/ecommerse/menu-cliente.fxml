@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="panelPrincipal" prefHeight="525.0" prefWidth="700.0" stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.ClienteController">
+   <children>
+      <ImageView fitHeight="72.0" fitWidth="73.0" layoutX="54.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Imagen%201.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="textBusqueda" layoutX="247.0" layoutY="25.0" prefHeight="41.0" prefWidth="263.0" promptText="Introduce el nombre de un producto" styleClass="topBar" />
+      <Button layoutX="545.0" layoutY="19.0" mnemonicParsing="false" onAction="#onClicCarrito" prefHeight="54.0" prefWidth="54.0" styleClass="iconButton">
+         <graphic>
+            <ImageView fitHeight="41.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true" styleClass="iconButton">
+               <image>
+                  <Image url="@carrito.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="608.0" layoutY="19.0" mnemonicParsing="false" onAction="#onClicPerfil" styleClass="iconButton">
+         <graphic>
+            <ImageView fitHeight="40.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true" styleClass="iconImage">
+               <image>
+                  <Image url="@persona.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="32.0" layoutY="139.0" mnemonicParsing="false" onAction="#onClicInicio" styleClass="sidebarButton" text="Inicio" />
+      <Button layoutX="12.0" layoutY="196.0" mnemonicParsing="false" onAction="#onClicCategorias" styleClass="sidebarButton" text="Categorias" />
+      <Button layoutX="8.0" layoutY="255.0" mnemonicParsing="false" onAction="#onClicPedidos" styleClass="sidebarButton" text="Mis pedidos" />
+      <Button layoutX="3.0" layoutY="371.0" mnemonicParsing="false" onAction="#onClicDirecciones" prefHeight="46.0" prefWidth="134.0" styleClass="sidebarButton" text="Direccion(es)" />
+      <AnchorPane fx:id="panePequeno" layoutX="140.0" layoutY="93.0" prefHeight="399.0" prefWidth="545.0" styleClass="contentPane" />
+      <Button layoutX="190.0" layoutY="26.0" mnemonicParsing="false" onAction="#onClicBuscar" styleClass="iconButton">
+         <graphic>
+            <ImageView fitHeight="19.0" fitWidth="44.0" pickOnBounds="true" preserveRatio="true" styleClass="iconButton">
+               <image>
+                  <Image url="@lupa.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="27.0" layoutY="313.0" mnemonicParsing="false" onAction="#onClicEnvios" styleClass="sidebarButton" text="Envios" />
+   </children>
+</AnchorPane>

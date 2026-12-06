@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+
+<AnchorPane fx:id="panelPrincipal" prefHeight="485.0" prefWidth="700.0" styleClass="root" stylesheets="@estilo.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.RegistroController">
+   <children>
+      <Label layoutX="290.0" layoutY="166.0" text="Introduce tus datos" />
+      <Label layoutX="197.0" layoutY="230.0" text="Nombre:" />
+      <Label layoutX="197.0" layoutY="285.0" text="Email:" />
+      <Label layoutX="197.0" layoutY="344.0" text="Contraseña: " />
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="273.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Imagen%201.png" />
+         </image>
+      </ImageView>
+      <Line endX="100.0" layoutX="348.0" layoutY="134.0" startX="-100.0" />
+      <TextField fx:id="textNombre" layoutX="305.0" layoutY="219.0" styleClass="text-field" />
+      <PasswordField fx:id="textContrasena" layoutX="305.0" layoutY="333.0" styleClass="text-field" />
+      <TextField fx:id="textEmail" layoutX="305.0" layoutY="274.0" styleClass="text-field" />
+      <Button layoutX="217.0" layoutY="414.0" mnemonicParsing="false" onAction="#onClicVolver" styleClass="menuButton" text="Volver" />
+      <Button layoutX="367.0" layoutY="415.0" mnemonicParsing="false" onAction="#onClicRegistrarse" styleClass="primaryButton" text="Registarse" />
+   </children>
+</AnchorPane>

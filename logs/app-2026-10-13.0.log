@@ -1,0 +1,4 @@
+2026-10-13 16:30:42,501 INFO  com.example.ecommerse.bd.BD - Conexión a base de datos exitosa.
+2026-10-13 16:31:04,127 INFO  c.e.e.controller.RegistroController - Se registro un nuevo usuario correctamente.hoa@gmail.com
+2026-10-13 16:31:26,649 INFO  c.e.e.controller.HelloController - Login exitoso para el usuario: hoa@gmail.com (rol: CLIENTE)
+2026-10-13 16:33:12,708 INFO  c.e.e.c.CarritoClienteController - Pedido agregado correctamente. Email: hoa@gmail.com

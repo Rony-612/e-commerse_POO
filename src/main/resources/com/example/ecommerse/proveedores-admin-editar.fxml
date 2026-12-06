@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="panePequeno" stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.ProveedoresAdminEditarController">
+   <children>
+      <Label layoutX="243.0" layoutY="-25.0" styleClass="label-titulo" text="Editar proveedor" />
+      <Label layoutX="135.0" layoutY="57.0" prefHeight="17.0" prefWidth="68.0" text="Nombre:" />
+      <Label layoutX="133.0" layoutY="115.0" text="Contacto:" />
+      <TextField fx:id="textNombre" layoutX="229.0" layoutY="45.0" prefHeight="41.0" prefWidth="183.0" />
+      <TextField fx:id="textContacto" layoutX="229.0" layoutY="103.0" prefHeight="41.0" prefWidth="183.0" />
+      <Button layoutX="441.0" layoutY="95.0" mnemonicParsing="false" onAction="#onClicEditar" styleClass="boton-carrito" text="Editar" />
+      <Button layoutX="436.0" layoutY="152.0" mnemonicParsing="false" onAction="#onClicVolver" styleClass="botonVolver" text="Volver" />
+      <Label layoutX="132.0" layoutY="177.0" text="Telefono:" />
+      <Label layoutX="132.0" layoutY="240.0" text="Correo:" />
+      <TextField fx:id="textTelefono" layoutX="229.0" layoutY="165.0" prefHeight="41.0" prefWidth="183.0" />
+      <TextField fx:id="textCorreo" layoutX="229.0" layoutY="228.0" prefHeight="41.0" prefWidth="183.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="panePequeno" prefHeight="200.0" stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.CarritoClientePagoController">
+   <children>
+      <Label layoutX="225.0" layoutY="-29.0" styleClass="label-titulo" text="Pago" />
+      <Label layoutX="111.0" layoutY="77.0" text="Metodo de pago: " />
+      <ChoiceBox fx:id="choiceMetodo" layoutX="236.0" layoutY="62.0" prefWidth="150.0" />
+      <Label layoutX="145.0" layoutY="24.0" text="Monto total: " />
+      <Label fx:id="labelMonto" alignment="CENTER" layoutX="179.0" layoutY="24.0" prefHeight="17.0" prefWidth="209.0" text="Label" />
+      <Label layoutX="179.0" layoutY="127.0" text="Eliga la dirección de envio" />
+      <TableView fx:id="tablaDirecciones" layoutX="45.0" layoutY="153.0" onMouseClicked="#clicTablaDirecciones" prefHeight="145.0" prefWidth="408.0" styleClass="table-view-productos" />
+      <Button fx:id="botonPagar" disable="true" layoutX="300.0" layoutY="305.0" mnemonicParsing="false" onAction="#onClicPagar" styleClass="boton-carrito" text="Pagar" />
+      <Button layoutX="118.0" layoutY="304.0" mnemonicParsing="false" onAction="#onClicAgregarDireccion" styleClass="botonVolver" text="Agregar direccion" />
+   </children>
+</AnchorPane>

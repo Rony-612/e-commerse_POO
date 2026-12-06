@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="panelPrincipal" prefHeight="525.0" prefWidth="700.0" stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.AdminController">
+   <children>
+      <Button layoutX="318.0" layoutY="7.0" mnemonicParsing="false" onAction="#onClicPerfil" prefHeight="49.0" prefWidth="49.0" styleClass="iconButton">
+         <graphic>
+            <ImageView fitHeight="43.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Imagen%201.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button layoutX="14.0" layoutY="78.0" mnemonicParsing="false" onAction="#onClicCategorias" styleClass="sidebarButton" text="Categorias" />
+      <Button layoutX="238.0" layoutY="78.0" mnemonicParsing="false" onAction="#onClicInventario" styleClass="sidebarButton" text="Inventario" />
+      <Button layoutX="128.0" layoutY="78.0" mnemonicParsing="false" onAction="#onClicProductos" styleClass="sidebarButton" text="Productos" />
+      <Button layoutX="345.0" layoutY="78.0" mnemonicParsing="false" onAction="#onClicProveedores" styleClass="sidebarButton" text="Proveedores" />
+      <Button layoutX="483.0" layoutY="78.0" mnemonicParsing="false" onAction="#onClicCompras" styleClass="sidebarButton" text="Compras" />
+      <Button layoutX="270.0" layoutY="124.0" mnemonicParsing="false" onAction="#onClicRecomendaciones" styleClass="sidebarButton" text="Recomendaciones" />
+      <Button layoutX="592.0" layoutY="78.0" mnemonicParsing="false" onAction="#onClicEnvios" styleClass="sidebarButton" text="Envios" />
+      <Button layoutX="439.0" layoutY="124.0" mnemonicParsing="false" onAction="#onClicReportes" styleClass="sidebarButton" text="Reportes" />
+      <AnchorPane fx:id="panePequeno" layoutX="14.0" layoutY="170.0" prefHeight="323.0" prefWidth="676.0" styleClass="contentPane" />
+      <Button layoutX="165.0" layoutY="124.0" mnemonicParsing="false" onAction="#onClicUsuarios" styleClass="sidebarButton" text="Usuarios" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="panePequeno" stylesheets="@estilo_menu.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ecommerse.controller.CategoriasAdminController">
+   <children>
+      <TableView fx:id="tablaCategorias" layoutX="154.0" layoutY="34.0" onMouseClicked="#clicTablaCategorias" prefHeight="171.0" prefWidth="332.0" styleClass="table-view-productos" />
+      <Button layoutX="282.0" layoutY="216.0" mnemonicParsing="false" onAction="#onClicAgregar" styleClass="boton-carrito" text="Agregar" />
+      <Button fx:id="botonEditar" disable="true" layoutX="401.0" layoutY="215.0" mnemonicParsing="false" onAction="#onClicEditar" styleClass="botonVolver" text="Editar" />
+      <Button fx:id="botonEliminar" disable="true" layoutX="154.0" layoutY="215.0" mnemonicParsing="false" onAction="#onClicEliminar" styleClass="botonVolver" text="Eliminar" />
+      <Label layoutX="279.0" layoutY="-19.0" styleClass="label-titulo" text="Categorias" />
+   </children>
+</AnchorPane>

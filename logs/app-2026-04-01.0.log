@@ -1,0 +1,14 @@
+2026-04-01 00:21:12,065 INFO  com.example.ecommerse.bd.BD - Conexión a base de datos exitosa.
+2026-04-01 00:21:33,406 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:21:40,482 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:21:44,315 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:21:50,849 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:21:54,982 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:21:59,982 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:22:04,165 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronaldo@gmail.com)
+2026-04-01 00:22:09,032 WARN  c.e.e.controller.HelloController - Login fallido: correo o contraseña incorrectos (ronal@gmail.com)
+2026-04-01 00:24:14,161 INFO  com.example.ecommerse.bd.BD - Conexión a base de datos exitosa.
+2026-04-01 00:24:29,706 INFO  c.e.e.controller.HelloController - Login exitoso para el usuario: ronaldo@gmail.com (rol: CLIENTE)
+2026-04-01 00:25:50,616 INFO  c.e.e.controller.HelloController - Login exitoso para el usuario: ronaldo@gmail.com (rol: CLIENTE)
+2026-04-01 00:27:18,800 INFO  c.e.e.c.CarritoClienteController - Pedido agregado correctamente. Email: ronaldo@gmail.com
+2026-04-01 00:28:02,782 INFO  c.e.e.controller.HelloController - Login exitoso para el usuario: rangel@gmail.com (rol: ADMIN)
